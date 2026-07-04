@@ -1,0 +1,17 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    border: 0;
+}
+
+h1{
+    color: greenyellow;
+    font-weight: 700;
+    font-family: "Inika", sans-serif;
+}
+
+p{
+    opacity: 0.70;
+    font-size: 1.2rem;
+    color: cornflowerblue;
+}
